@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SOS Beacon</string>
+
+    <!-- Status & Telemetry -->
+    <string name="status_transmitting">TRANSMITTING</string>
+    <string name="status_standby">STANDBY</string>
+    <string name="status_flash_ready">LED FLASH READY</string>
+    <string name="status_screen_fallback">SCREEN BEACON ONLY</string>
+    <string name="status_camera_busy">FLASH IN USE BY ANOTHER APP</string>
+    <string name="battery_format">%1$d%%</string>
+    <string name="cycle_count_format">CYCLE %1$02d</string>
+
+    <!-- Main Action -->
+    <string name="action_sos_start">START</string>
+    <string name="action_sos_stop">STOP</string>
+    <string name="action_tap_to_transmit">TAP TO TRANSMIT</string>
+    <string name="action_tap_to_halt">TAP TO HALT</string>
+    <string name="cd_beacon_toggle">Toggle emergency flash signal</string>
+
+    <!-- Signal Modes -->
+    <string name="mode_sos">SOS</string>
+    <string name="mode_strobe">Strobe</string>
+    <string name="mode_torch">Torch</string>
+    <string name="mode_morse">Morse</string>
+
+    <!-- Mode Descriptions & Controls -->
+    <string name="sos_pattern_label">INTERNATIONAL MORSE CODE</string>
+    <string name="sos_speed_label">Signal Speed</string>
+    <string name="speed_slow">Slow</string>
+    <string name="speed_standard">Standard</string>
+    <string name="speed_fast">Fast</string>
+    <string name="unit_ms_format">%1$d ms/dot</string>
+
+    <string name="strobe_frequency_label">Strobe Frequency</string>
+    <string name="strobe_hz_format">%1$d Hz</string>
+    <string name="strobe_warning_note">High-intensity rhythmic flash for rescue and roadside visibility.</string>
+
+    <string name="torch_intensity_label">Flash Brightness</string>
+    <string name="torch_level_format">Level %1$d / %2$d</string>
+    <string name="torch_fixed_power">Maximum LED output (fixed hardware intensity)</string>
+
+    <string name="morse_input_label">Custom Distress Message</string>
+    <string name="morse_input_placeholder">Enter text (e.g. HELP, MED)</string>
+    <string name="morse_preset_help">HELP</string>
+    <string name="morse_preset_med">MEDICAL</string>
+    <string name="morse_preset_water">WATER</string>
+    <string name="morse_preset_here">HERE</string>
+    <string name="morse_loop_label">Loop Transmission</string>
+
+    <!-- Utility Toggles & Quick Actions -->
+    <string name="toggle_audio_whistle">Audio Tone</string>
+    <string name="toggle_screen_sync">Screen Flash</string>
+    <string name="toggle_haptics">Haptic Pulse</string>
+    <string name="action_fullscreen_beacon">Screen Beacon</string>
+    <string name="action_emergency_dial">Emergency Dial</string>
+    <string name="cd_audio_toggle">Toggle distress audio tone</string>
+    <string name="cd_screen_sync_toggle">Toggle screen flash synchronization</string>
+    <string name="cd_haptics_toggle">Toggle tactile haptic pulses</string>
+    <string name="cd_fullscreen_beacon">Open full-screen emergency beacon</string>
+    <string name="cd_emergency_dial">Open emergency phone dialer</string>
+
+    <!-- Full Screen Beacon -->
+    <string name="fullscreen_beacon_title">FULL-SCREEN BEACON</string>
+    <string name="fullscreen_exit_hint">Tap Exit or press Back to return</string>
+    <string name="fullscreen_exit">Exit Beacon</string>
+    <string name="beacon_color_white">White</string>
+    <string name="beacon_color_red">Rescue Red</string>
+    <string name="beacon_color_amber">Amber</string>
+
+    <!-- Emergency Dial Sheet -->
+    <string name="dial_dialog_title">Emergency Services</string>
+    <string name="dial_dialog_subtitle">Opens your phone dialer without placing an automatic call.</string>
+    <string name="dial_112_label">112 — International Emergency</string>
+    <string name="dial_911_label">911 — North America Emergency</string>
+    <string name="dial_999_label">999 — UK / Commonwealth</string>
+    <string name="dial_cancel">Cancel</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "SOS Beacon",
+  "description": "Emergency SOS flashlight beacon with International Morse code, strobe, custom Morse transmitter, and audio whistle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
